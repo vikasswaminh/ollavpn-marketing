@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Privacy Policy — OllaVPN</title>
-<meta name="description" content="How OllaVPN collects, uses, and protects your data. We are a no-logs privacy VPN: we do not record the sites you visit, your DNS queries, or your traffic." />
+<title>Privacy Policy — OllaVPN for Business Teams</title>
+<meta name="description" content="What OllaVPN for Business Teams collects, including DNS activity visible to team admins, why, who can see it and how long it is kept." />
 <link rel="canonical" href="https://ollavpn.com/privacy" />
 <meta name="robots" content="index, follow" />
 <meta name="theme-color" content="#FFFFFF" />
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="OllaVPN" />
-<meta property="og:title" content="Privacy Policy — OllaVPN" />
+<meta property="og:title" content="Privacy Policy — OllaVPN for Business Teams" />
 <meta property="og:url" content="https://ollavpn.com/privacy" />
 <link rel="stylesheet" href="/styles.css?v=20260921_restored_v3" />
 <style>
@@ -373,81 +373,111 @@
 <main class="legal">
 <article>
 <h1>Privacy Policy</h1>
-<p class="eff">Effective 11 July 2026 · This is our current policy and may be updated; material changes are announced here at least 30 days before they take effect.</p>
+<p class="eff"><strong>DRAFT for legal review — not in force.</strong> Effective [D0 DATE] for OllaVPN for Business Teams. Personal accounts created before [D0 DATE] remain under our <a href="/privacy-2026-07">11 July 2026 policy</a> until they close on [D0 + 30 DATE].</p>
 
-<p class="lede">OllaVPN exists to keep your browsing private. The best way to protect data is to never collect it. This page describes exactly what we do and do not collect, why, and how long we keep it.</p>
+<p class="lede">OllaVPN for Business Teams gives organisations an encrypted VPN for their people, with DNS security and DNS activity their admins can see. This page explains what we collect, why, who can see it and how long we keep it.</p>
 
-<h2>1. Our core commitment: no activity logs</h2>
-<p>We do <strong>not</strong> log, store, or share:</p>
+<h2>1. Who is responsible for your data</h2>
+<p>OllaVPN is operated by [LEGAL ENTITY NAME], [REGISTERED ADDRESS] ("we").</p>
 <ul>
-<li>The websites, IP addresses, or services you connect to.</li>
-<li>Your DNS queries. DNS runs inside the encrypted tunnel and is not recorded.</li>
-<li>Per-destination, per-port, or per-flow byte counts.</li>
-<li>Any browsing-history-equivalent data.</li>
-<li>Your real name, home address, phone number, payment details, or government ID. The free tier has no payment surface, so we have no way to receive any of these in the first place.</li>
+<li><strong>Team data.</strong> When you use OllaVPN as a member of a team, the organisation that owns the team decides how your data is used. It is the <em>controller</em>; we are its <em>processor</em> and act only on its instructions under our <a href="/dpa">Data Processing Agreement</a>.</li>
+<li><strong>Our own data.</strong> For the contact details of the people who create and administer a team, website enquiries, and security and abuse defense, we are the controller.</li>
 </ul>
-<p>We cannot hand over what we do not have.</p>
 
-<h2>2. What we do collect, and why</h2>
-<h3>2.1 Account data</h3>
+<h2>2. What we collect</h2>
+<h3>2.1 Account and team data</h3>
 <table>
 <tr><th>Data</th><th>Why</th><th>Retention</th></tr>
-<tr><td>Email address</td><td>Account identity, sign-in, password recovery, security alerts</td><td>While your account exists; deleted within 30 days of closure</td></tr>
-<tr><td>Password (Argon2id hash)</td><td>Authentication. Your plaintext password is never stored or logged.</td><td>While your account exists</td></tr>
-<tr><td>Email-verified and account-created timestamps</td><td>Anti-abuse and the &ldquo;verify before access&rdquo; gate</td><td>While your account exists</td></tr>
-<tr><td>Device public key</td><td>Identifies your registered device on our network</td><td>While the device is registered</td></tr>
+<tr><td>Email address</td><td>Sign-in, invitations, password recovery, security alerts</td><td>While the account exists; deleted within 30 days of closure</td></tr>
+<tr><td>Password (Argon2id hash)</td><td>Authentication. Plaintext passwords are never stored or logged.</td><td>While the account exists</td></tr>
+<tr><td>Team name, members, roles, invitations</td><td>Running the team and its admin console</td><td>While the team exists; deleted within 30 days of closure</td></tr>
 </table>
 
-<h3>2.2 Operational &amp; abuse-defense data</h3>
-<p>A free, unlimited-data VPN is a target for abuse. The minimum data below exists solely to keep the service usable and safe for everyone; none of it describes your browsing.</p>
+<h3>2.2 Device data</h3>
 <table>
 <tr><th>Data</th><th>Why</th><th>Retention</th></tr>
-<tr><td>Signup IP address</td><td>Per-IP signup rate limit (anti-abuse)</td><td>7 days</td></tr>
-<tr><td>Login IP address (per attempt)</td><td>Credential-stuffing defense (per-IP login rate limit)</td><td>1 hour rolling</td></tr>
-<tr><td>Session (refresh) tokens</td><td>Session management; you can review and revoke sessions in your dashboard</td><td>90 days after last use, or until you sign out</td></tr>
-<tr><td>Daily bandwidth counter</td><td>Fair-use soft/hard caps that keep the shared free network healthy</td><td>90 days</td></tr>
-<tr><td>Security audit-log entries</td><td>The security-event timeline you can review in your dashboard</td><td>1 year</td></tr>
-<tr><td>Abuse reports filed against an account</td><td>Triage and dispute</td><td>Until resolved, then 90 days</td></tr>
+<tr><td>Device name and public key</td><td>Identifying each registered device</td><td>While the device is registered</td></tr>
+<tr><td>Tunnel IP address assigned to the device</td><td>Routing traffic and attributing DNS activity to the device</td><td>While the device is registered</td></tr>
+<tr><td>Last-connected time</td><td>Showing online status and removing stale devices</td><td>While the device is registered</td></tr>
 </table>
-<p>We keep a single per-device &ldquo;last handshake&rdquo; timestamp (minute-level) to show online status and to clean up stale devices. It is not a per-session activity log.</p>
 
-<h2>3. Where your data lives</h2>
-<p>Account data is stored on our own infrastructure, not rented from a hyperscaler. TLS at our edge is terminated by Cloudflare; a Cloudflare Turnstile challenge runs only at signup to block bots. Country-level GeoIP lookups use a local database on our servers &mdash; no per-query data leaves our infrastructure. We do not publish the number or exact locations of our exit servers.</p>
-<p>Your tunneled traffic &mdash; the actual data you send and receive &mdash; only ever transits our exit servers and the public internet. It does not pass through Cloudflare, and its contents are never inspected or logged.</p>
-
-<h2>4. Third parties, advertising, and tracking</h2>
-<p>We do <strong>not</strong> sell, rent, or trade your data. There is <strong>no advertising, no analytics SDK, and no tracking pixel</strong> in our apps. We share data with a service provider only when it is strictly required to operate the product (for example, edge TLS or email delivery) and only under a data-processing agreement, or when compelled by valid legal process (see section 6).</p>
-
-<h2>5. Your rights</h2>
-<p>Wherever you live &mdash; the EU, UK, California, or elsewhere &mdash; you can:</p>
+<h3>2.3 DNS activity</h3>
+<p>This is the main difference from a personal privacy VPN, so we are specific about it. For each DNS lookup a team device makes while connected, we record:</p>
 <ul>
-<li><strong>Access / port</strong> &mdash; request a structured copy of the data we hold on you (returned within 30 days).</li>
-<li><strong>Rectify</strong> &mdash; correct inaccurate account data.</li>
-<li><strong>Erase</strong> &mdash; delete your account and associated data yourself at any time from your dashboard (or by emailing us). We complete deletion within 30 days, retaining only pre-existing security audit entries for the limited period required for abuse defense.</li>
-<li><strong>Object / restrict</strong> &mdash; particularly for the anti-abuse rate-limit data.</li>
+<li>the domain name looked up and the record type;</li>
+<li>the time;</li>
+<li>the device that made it;</li>
+<li>whether it was allowed or blocked, and the policy or threat category that decided it.</li>
 </ul>
-<p>To exercise any right, email <a href="mailto:privacy@ollavpn.com">privacy@ollavpn.com</a> from your account address. We reply within 7 days.</p>
+<p>DNS filtering and these records are handled by OllaDNS, our DNS security provider (see section 5). Your team's admins can see this activity for the team's devices. Records are kept for [DNS LOG RETENTION — TO CONFIRM WITH OLLADNS] unless your team's settings or agreement say otherwise.</p>
+<p>If our DNS security provider is unreachable, lookups are answered by our own resolver so your team stays online. Lookups made during that time are not recorded.</p>
 
-<h2>6. Government &amp; legal requests</h2>
-<p>If we ever receive a lawful request, we will: (1) require formal, valid legal process; (2) notify you before disclosure where we are legally permitted to; (3) disclose only the specific data named &mdash; never bulk exports; and (4) provide only what we actually hold, which for activity data is nothing. We maintain a <a href="/warrant-canary">warrant canary</a> as an additional transparency signal.</p>
-
-<h2>7. Children</h2>
-<p>OllaVPN is not directed at anyone under 18. We do not knowingly collect a child's data, and &mdash; per India's DPDP Act &sect;9 &mdash; we do not process it without verifiable parental consent, nor do we track or target advertising at children. If you believe a child has created an account, email <a href="mailto:privacy@ollavpn.com">privacy@ollavpn.com</a> and we will delete it.</p>
-
-<h2>India &mdash; Digital Personal Data Protection Act, 2023</h2>
-<p>If you are in India, the DPDP Act 2023 applies. As a Data Principal you can access a summary of the personal data we process and with whom it is shared (&sect;11); request correction or erasure (&sect;12); raise a grievance (&sect;13); and nominate someone to exercise your rights (&sect;14). You may withdraw consent at any time &mdash; as easily as you gave it (&sect;6); withdrawing consent means deleting your account (from your dashboard, or by emailing us).</p>
-<p><strong>Grievance Officer:</strong> Rajesh S, <a href="mailto:rajesh.s@networkershome.com">rajesh.s@networkershome.com</a>. Unresolved grievances may be escalated to the Data Protection Board of India.</p>
-
-<h2>8. Changes to this policy</h2>
-<p>We announce material changes on this page at least 30 days before they take effect.</p>
-
-<h2>9. Contact</h2>
+<h3>2.4 What we do not collect</h3>
 <ul>
-<li>Privacy &amp; data requests &mdash; <a href="mailto:privacy@ollavpn.com">privacy@ollavpn.com</a></li>
-<li>Grievance Officer (DPDP) &mdash; Rajesh S, <a href="mailto:rajesh.s@networkershome.com">rajesh.s@networkershome.com</a></li>
-<li>Abuse &amp; takedowns &mdash; <a href="mailto:abuse@ollavpn.com">abuse@ollavpn.com</a></li>
-<li>Security disclosure &mdash; <a href="mailto:security@ollavpn.com">security@ollavpn.com</a></li>
-<li>General support &mdash; <a href="mailto:support@ollavpn.com">support@ollavpn.com</a></li>
+<li>The content of your traffic. It is encrypted between your device and our exit and is never inspected.</li>
+<li>Per-connection or per-destination traffic logs from our exit servers.</li>
+<li>Payment card numbers. [WHEN BILLING STARTS: PAYMENT PROVIDER NAME] will process payments directly.</li>
+</ul>
+
+<h3>2.5 Operational and security data</h3>
+<table>
+<tr><th>Data</th><th>Why</th><th>Retention</th></tr>
+<tr><td>Sign-up IP address</td><td>Per-IP sign-up rate limit (anti-abuse)</td><td>7 days</td></tr>
+<tr><td>Sign-in IP address (per attempt)</td><td>Credential-stuffing defense</td><td>1 hour, rolling</td></tr>
+<tr><td>Session (refresh) tokens</td><td>Keeping you signed in; you can review and revoke sessions</td><td>90 days after last use, or until you sign out</td></tr>
+<tr><td>Daily bandwidth counter per device</td><td>Fair use and capacity planning</td><td>90 days</td></tr>
+<tr><td>Security and admin events (sign-ins, device changes, policy changes, connects)</td><td>Your team's audit trail and our abuse defense</td><td>1 year</td></tr>
+<tr><td>Abuse reports</td><td>Triage and dispute</td><td>Until resolved, then 90 days</td></tr>
+</table>
+
+<h2>3. Who can see what</h2>
+<table>
+<tr><th>Data</th><th>Team admins</th><th>Team members</th><th>Us</th></tr>
+<tr><td>DNS activity</td><td>All team devices</td><td>Not shown</td><td>Only to operate, secure and support the service, or when your team asks us to</td></tr>
+<tr><td>Members and devices</td><td>Yes</td><td>Their own</td><td>Same as above</td></tr>
+<tr><td>Audit trail</td><td>Yes</td><td>Their own events</td><td>Same as above</td></tr>
+</table>
+<p>The apps tell every member that their DNS activity is visible to their team's admins.</p>
+
+<h2>4. Advertising and selling data</h2>
+<p>We do not sell or rent personal data, we show no advertising, and there are no advertising or analytics SDKs in our apps.</p>
+
+<h2>5. Service providers</h2>
+<p>We use a small number of providers, each under a data processing agreement. The current list, with what each does and where, is in Annex 3 of our <a href="/dpa">Data Processing Agreement</a>. In short: Cloudflare (website and sign-in edge, bot check at sign-up), MailSetu (account emails), OllaDNS (DNS filtering and DNS activity records), and the hosting providers of our servers.</p>
+
+<h2>6. Where data is processed</h2>
+<p>Our control plane runs in Germany (EU). VPN traffic and DNS lookups are handled at the exit your device connects to, in Europe or North America. DNS activity records are stored by OllaDNS in [OLLADNS STORAGE REGION — TO CONFIRM]. Where data leaves the EEA or UK, we rely on [TRANSFER MECHANISM — e.g. Standard Contractual Clauses — TO CONFIRM].</p>
+
+<h2>7. Your rights</h2>
+<p>You can access, correct, export and delete your data, and object to or restrict processing, under the laws that apply to you (including the GDPR, UK GDPR, California law and India's DPDP Act).</p>
+<ul>
+<li><strong>Team members:</strong> send requests about team data to your organisation's admin. We help your organisation answer them.</li>
+<li><strong>Everyone else:</strong> email <a href="mailto:privacy@ollavpn.com">privacy@ollavpn.com</a> from your account address. We reply within 7 days and complete requests within 30.</li>
+</ul>
+<p>You can also export your data and delete your account from your dashboard.</p>
+
+<h2>8. Government and legal requests</h2>
+<p>We require valid legal process, disclose only the specific data named, and never provide bulk exports. Where a request concerns a team's data, we refer the requester to the organisation that owns the team and notify it, unless the law forbids us. We maintain a <a href="/warrant-canary">warrant canary</a>.</p>
+
+<h2>9. Security</h2>
+<p>Traffic is protected by WireGuard with a hybrid post-quantum key exchange. Passwords are hashed with Argon2id. Our control plane has no public SSH, administrative access is key-based and limited to named operators, and devices on our network cannot reach each other. Annex 2 of our <a href="/dpa">Data Processing Agreement</a> lists our security measures.</p>
+
+<h2>10. Children</h2>
+<p>OllaVPN for Business Teams is for organisations and their staff. It is not directed at anyone under 18.</p>
+
+<h2>India — Digital Personal Data Protection Act, 2023</h2>
+<p>If you are in India, you can access a summary of your personal data and who it is shared with, request correction or erasure, raise a grievance, and nominate someone to exercise your rights. Grievance Officer: Rajesh S, <a href="mailto:rajesh.s@networkershome.com">rajesh.s@networkershome.com</a>. Unresolved grievances may be escalated to the Data Protection Board of India.</p>
+
+<h2>11. Changes to this policy</h2>
+<p>We announce material changes on this page at least 30 days before they take effect, and email team owners.</p>
+
+<h2>12. Contact</h2>
+<ul>
+<li>Privacy and data requests — <a href="mailto:privacy@ollavpn.com">privacy@ollavpn.com</a></li>
+<li>Grievance Officer (DPDP) — Rajesh S, <a href="mailto:rajesh.s@networkershome.com">rajesh.s@networkershome.com</a></li>
+<li>Abuse and takedowns — <a href="mailto:abuse@ollavpn.com">abuse@ollavpn.com</a></li>
+<li>Security disclosure — <a href="mailto:security@ollavpn.com">security@ollavpn.com</a></li>
+<li>Support — <a href="mailto:support@ollavpn.com">support@ollavpn.com</a></li>
 </ul>
 </article>
 </main>
